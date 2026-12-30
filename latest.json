@@ -2,8 +2,8 @@
   "pc": {
     "version": "1.1.12",
     "url": "https://github.com/xiaosa1976/MaibaKTV-Releases/releases/download/v1.1.12/MaibaKTV-Setup-1.1.12.exe",
-    "sha256": "7016f5d692d7de49d0e35e4f0b0c204edb960a9510a2477917ddf6d874e28fa5",
-    "size": 495965479,
+    "sha256": "7d4cd01fe3a368041354424e6fa4d0a30b6e346c247f0e3b279e790a1fd2c532",
+    "size": 496013747,
     "notes": "新增自动更新功能：以后有新版本会自动提示。"
   },
   "android": {
