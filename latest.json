@@ -2,16 +2,16 @@
   "pc": {
     "version": "1.1.12",
     "url": "https://github.com/xiaosa1976/MaibaKTV-Releases/releases/download/v1.1.12/MaibaKTV-Setup-1.1.12.exe",
-    "sha256": "7d4cd01fe3a368041354424e6fa4d0a30b6e346c247f0e3b279e790a1fd2c532",
-    "size": 496013747,
+    "sha256": "1aa9bbd8e25618f5a429ce8efeaf7352671b896ebd9502fb6db0fad57fcc998e",
+    "size": 496073698,
     "notes": "新增自动更新功能：以后有新版本会自动提示。"
   },
   "android": {
     "version": "1.0.28",
     "versionCode": 29,
     "url": "https://github.com/xiaosa1976/MaibaKTV-Releases/releases/download/v1.1.12/MaibaKTV-Android-1.0.28.apk",
-    "sha256": "bc68c4c0379c661b8a35a3b006392d7dded8b2549bc0d6499c5adf73cd96c84c",
-    "size": 101833454,
+    "sha256": "913a0d21a50dc4e246d889e0910dc769c6d27e7e297da79d3c756937e4aa4d13",
+    "size": 101833529,
     "notes": "新增自动更新功能；修复设置页下载线程数返回后显示回 4 的问题。"
   }
 }
