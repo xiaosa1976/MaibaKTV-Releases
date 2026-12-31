@@ -1,17 +1,17 @@
 {
   "pc": {
-    "version": "1.1.12",
-    "url": "https://github.com/xiaosa1976/MaibaKTV-Releases/releases/download/v1.1.12/MaibaKTV-Setup-1.1.12.exe",
-    "sha256": "1aa9bbd8e25618f5a429ce8efead7352671b896ebd9502fb6db0fad57fcc998e",
-    "size": 496073698,
-    "notes": "新增自动更新功能：以后有新版本会自动提示。"
+    "version": "1.1.13",
+    "url": "https://github.com/xiaosa1976/MaibaKTV-Releases/releases/download/v1.1.13/MaibaKTV-Setup-1.1.13.exe",
+    "sha256": "95d40e9d5658f59e029453b4156c25973680e8d4a84e6d77746e9d323d5836ed",
+    "size": 496200779,
+    "notes": "修复下载列表里删除正在下载或下载失败的歌曲没有反应的问题；加密保存歌曲解密密钥。"
   },
   "android": {
-    "version": "1.0.28",
-    "versionCode": 29,
-    "url": "https://github.com/xiaosa1976/MaibaKTV-Releases/releases/download/v1.1.12/MaibaKTV-Android-1.0.28.apk",
-    "sha256": "913a0d21a50dc4e246d889e0910dc769c6d27e7e297da79d3c756937e4aa4d13",
-    "size": 101833529,
-    "notes": "新增自动更新功能；修复设置页下载线程数返回后显示回 4 的问题。"
+    "version": "1.0.29",
+    "versionCode": 30,
+    "url": "https://github.com/xiaosa1976/MaibaKTV-Releases/releases/download/v1.1.13/MaibaKTV-Android-1.0.29.apk",
+    "sha256": "f1a31e56f1e03947b19775a11255384f07451ec0bd6d780fa00b79fbf52aa730",
+    "size": 101833545,
+    "notes": "修复下载列表里删除歌曲可能又被加回来的问题；加密保存歌曲解密密钥。"
   }
 }
